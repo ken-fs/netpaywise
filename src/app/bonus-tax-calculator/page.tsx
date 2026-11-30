@@ -36,6 +36,7 @@ export default function BonusTax() {
         { q: "Do I get some of it back?", a: "Maybe. Withholding isn't your final tax. At filing, the bonus is just more income taxed at your real rate. If your top bracket is 12%, you'll likely get some back. At 24% or higher, the 22% may come up a little short." },
         { q: "Do states tax bonuses?", a: "Nine states don't tax wages at all: Texas, Florida, Washington, Tennessee, Nevada, South Dakota, Wyoming, Alaska and New Hampshire. Most others withhold bonuses at their own flat rate — New York's is 11.7%, plus 4.25% more in New York City. Pick “Another state” and enter it, or use the New York or Texas versions." },
         { q: "Is this the same as the ADP bonus calculator?", a: "No. This tool isn't from ADP and doesn't connect to any payroll system. It uses the same two IRS methods payroll providers use: the flat 22% rate, or the aggregate method on a regular check. Your real check can differ a little with your employer's setup, state or deductions." },
+        { q: "What is a bonus tax rate calculator?", a: `It shows how much of a bonus is withheld. The flat method takes ${sw.rate * 100}% federal plus 7.65% for Social Security and Medicare, and then your state tax. The calculator also shows the other method, where the bonus is added to a regular paycheck.` },
         { q: "How is a relocation bonus taxed?", a: `Like any other bonus. For ${y} the IRS treats relocation payments and moving reimbursements as taxable wages for almost everyone (the old moving exclusion now only covers active-duty military and some intelligence community moves). Paid as its own check, a ${usd(reloc)} relocation bonus loses about ${flatPct}% to federal withholding, Social Security and Medicare, so you keep about ${usd(relocKept)} before state tax.` },
         { q: "Is a signing bonus taxed differently?", a: `No. A signing bonus is supplemental pay, the same as a year-end bonus or commission, so it's usually withheld at the flat ${sw.rate * 100}% federal rate plus 7.65% for Social Security and Medicare.` },
         { q: "What if my bonus is over $1 million?", a: `Everything above $1 million in supplemental wages for the year must be withheld at ${sw.highRate * 100}%. The calculator applies that automatically.` },
@@ -50,6 +51,23 @@ export default function BonusTax() {
           <p>
             Either way, Social Security (6.2%) and Medicare (1.45%) come out too. Social Security
             stops once your total pay for {y} passes {cap}, so a big year-end bonus can skip it.
+          </p>
+          <h2>Bonus calculator: how to use it</h2>
+          <ol>
+            <li>Type the bonus amount and your regular pay.</li>
+            <li>Pick how it&apos;s paid: its own check, or added to a regular paycheck.</li>
+            <li>Pick your state, or choose &quot;Another state&quot; and enter your state rate.</li>
+          </ol>
+          <p>
+            You get the federal withholding, Social Security, Medicare, state tax and the amount you keep.
+            It works as a bonus payment calculator for any one-time pay: year-end, signing, retention or commission.
+          </p>
+          <h2>Supplemental wage calculator</h2>
+          <p>
+            &quot;Supplemental wages&quot; is the IRS name for pay outside your regular salary: bonuses, commissions,
+            overtime pay, severance and back pay. Employers can withhold a flat {sw.rate * 100}% on it when it&apos;s
+            paid separately. That is the bonus tax rate. The calculator applies it for you, and uses {sw.highRate * 100}% on
+            anything over $1 million in a year.
           </p>
           <h2>What was the bonus tax rate in 2023?</h2>
           <p>

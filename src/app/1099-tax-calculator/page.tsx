@@ -51,6 +51,24 @@ export default function TenNinetyNineTax() {
             <li><strong>Standard or itemized deduction</strong> — whichever is bigger ({usd(federal.standardDeduction.single)} single in {y}, {usd(prior.standardDeduction.single)} in {y - 1}).</li>
             <li><strong>QBI deduction</strong> — up to 20% of what&apos;s left of your business profit.</li>
           </ul>
+          <h2>1099 tax calculator for physicians</h2>
+          <p>
+            If you&apos;re a locum or contract doctor paid on a 1099, the same two taxes apply: self-employment tax and federal
+            income tax. Enter your 1099 pay minus expenses such as malpractice insurance, licenses, travel and CME, then add
+            any SEP-IRA or solo 401(k) contribution and health insurance premiums.
+          </p>
+          <p>
+            Two things to know. Social Security stops at {usd(federal.fica.socialSecurity.wageBase)}, but the 2.9% Medicare part
+            doesn&apos;t, so high earners keep paying it. And medicine counts as a service business for the QBI deduction, so
+            at high income that 20% deduction shrinks or disappears. The calculator doesn&apos;t model that phase-out. It
+            doesn&apos;t include state tax either, so add yours on top.
+          </p>
+          <h2>1099 tax percentage for {prior.taxYear}</h2>
+          <p>
+            Self-employment tax is 15.3% of 92.35% of your profit, up to the {usd(prior.fica.socialSecurity.wageBase)} Social
+            Security cap in {prior.taxYear}. Income tax comes on top at 10% to 37% depending on your bracket. Switch the year
+            to {prior.taxYear} in the calculator for your exact percentage.
+          </p>
           <h2>The simple habit</h2>
           <p>
             Every time a client pays you, move the calculator&apos;s percentage into a separate
