@@ -79,6 +79,21 @@ export default function BonusTax() {
             This calculator runs on {y} numbers. The 22% flat rate is the same, so a separate-check bonus
             is withheld the same way. The Social Security cap is different, so a very large bonus can differ a bit.
           </p>
+          <h2>Tax and bonus calculator: how much is a bonus taxed?</h2>
+          <p>
+            A bonus paid as its own check loses about {flatPct}% before state tax: {sw.rate * 100}%
+            federal plus 7.65% Social Security and Medicare. This tax and bonus calculator
+            adds your state on top and shows what you keep.
+          </p>
+          <ul>
+            <li>$1,000 bonus: about {usd(1000 * flatTotal)} withheld, {usd(1000 * (1 - flatTotal))} kept.</li>
+            <li>$5,000 bonus: about {usd(5000 * flatTotal)} withheld, {usd(5000 * (1 - flatTotal))} kept.</li>
+            <li>$10,000 bonus: about {usd(10000 * flatTotal)} withheld, {usd(10000 * (1 - flatTotal))} kept.</li>
+          </ul>
+          <p>
+            These assume a separate check and no state tax. Working overtime too? Try the{" "}
+            <a href="/overtime-calculator/">overtime calculator</a>.
+          </p>
           <h2>Relocation bonus tax calculator</h2>
           <p>
             A relocation bonus is taxed the same way as any other bonus. The IRS lists payments for
