@@ -113,6 +113,17 @@ export default function BonusTax() {
             they would need to pay about {usd(grossUp)} (more if your state taxes it). If your offer letter
             doesn&apos;t say whether the number is grossed up, ask HR before you sign.
           </p>
+          <h2>Signing bonus tax calculator</h2>
+          <p>
+            A signing bonus paid as its own check loses about {flatPct}% before state tax. On a $10,000
+            signing bonus, that&apos;s about {usd(10000 * flatTotal)} withheld and {usd(10000 * (1 - flatTotal))} kept.
+            Enter your amount in the calculator above, pick your state, and you get the number for your check.
+          </p>
+          <p>
+            The same math works as a bonus pay calculator and for checking bonus check taxes.
+            If the bonus is added to a regular paycheck, switch to &quot;Added to a paycheck&quot; and
+            expect more withheld up front. Some of it can come back when you file.
+          </p>
           <h2>Signing bonus and commission tax</h2>
           <p>
             Signing bonuses, retention bonuses and commissions are all supplemental wages too, so the

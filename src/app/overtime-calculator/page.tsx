@@ -22,6 +22,7 @@ export default function Overtime() {
         { q: "How do I calculate time and a half?", a: "Multiply your hourly rate by 1.5. At $20 an hour, time and a half is $30. Then multiply by your overtime hours: 10 hours of overtime is $300 on top of your regular pay." },
         { q: "How much of my overtime do I keep after taxes?", a: "Usually 65–80%, depending on your bracket and state. At $22 an hour, 8 hours of time and a half is $264 gross. A single filer in a no-tax state working a 40-hour base week keeps about $212 of it after federal withholding, Social Security and Medicare. The calculator shows your number under the result." },
         { q: "Is overtime taxed more?", a: "No. Overtime is regular income taxed at the same rates as the rest of your pay. A bigger check can be withheld at a higher rate, because payroll treats that week as if you earned it every week. That's why it feels like overtime gets hit harder. Any extra withholding comes back when you file." },
+        { q: "How much is overtime taxed?", a: "At the same rates as the rest of your pay. There's no special overtime rate. Federal tax, 6.2% Social Security, 1.45% Medicare and your state tax all apply, so you'll keep roughly 65–80% of each overtime dollar." },
         { q: "When does overtime start?", a: "Under federal law (the Fair Labor Standards Act), non-exempt workers get at least 1.5× their regular rate for hours over 40 in a workweek. A few states, like California, also pay overtime after 8 hours in a day." },
         { q: "When does double time apply?", a: "Federal law doesn't require it. California pays 2× after 12 hours in a day and after 8 hours on a seventh straight workday. Many union contracts and employers pay it for holidays. Switch the multiplier to check." },
         { q: "Does the no tax on overtime deduction lower my withholding?", a: "Not on its own. Payroll keeps withholding as normal, and you claim the deduction when you file. If you want more in each check now, you can lower your withholding on a new W-4." },
@@ -72,6 +73,14 @@ export default function Overtime() {
           <p>
             Example: at $22 an hour, 8 hours of time and a half is $264 gross. A single filer in a no-tax state
             keeps about $212 of it. Your number will differ with your state, filing status and regular pay.
+          </p>
+          <p>
+            A quick way to estimate it: take your overtime gross and multiply by 0.7 to 0.8. That&apos;s
+            what most people keep. The calculator gives the exact figure for your state and pay.
+          </p>
+          <p>
+            Got a bonus in the same check? Bonuses are withheld differently. See the{" "}
+            <a href="/bonus-tax-calculator/">bonus tax calculator</a>.
           </p>
           <h2>Overtime and tax brackets</h2>
           <p>
