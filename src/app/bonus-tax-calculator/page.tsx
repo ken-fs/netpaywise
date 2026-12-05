@@ -130,6 +130,17 @@ export default function BonusTax() {
             same {sw.rate * 100}% federal rate applies when they&apos;re paid separately. The calculator
             works for any of them: enter the amount, pick how it&apos;s paid, and see what you keep.
           </p>
+          <h2>Retention bonus tax calculator</h2>
+          <p>
+            A retention bonus is taxed like any other bonus. Paid as its own check, about {flatPct}% is withheld
+            before state tax: {sw.rate * 100}% federal plus 7.65% Social Security and Medicare. On a $5,000
+            retention bonus, you keep about {usd(5000 * (1 - flatTotal))}.
+          </p>
+          <p>
+            Type your amount into the calculator above and pick your state. If the bonus comes in a regular
+            paycheck, switch to &quot;Added to a paycheck&quot;. Check your agreement too: some retention
+            bonuses must be paid back if you leave early, and the tax withheld doesn&apos;t change that.
+          </p>
           <h2>Withholding isn&apos;t the final tax</h2>
           <p>
             Your bonus is still just income. When you file, it&apos;s added to your salary and taxed at

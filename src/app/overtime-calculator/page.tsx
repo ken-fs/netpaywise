@@ -82,6 +82,16 @@ export default function Overtime() {
             Got a bonus in the same check? Bonuses are withheld differently. See the{" "}
             <a href="/bonus-tax-calculator/">bonus tax calculator</a>.
           </p>
+          <h2>Federal tax rate for overtime pay</h2>
+          <p>
+            There&apos;s no separate federal tax rate for overtime. It&apos;s taxed at your normal federal bracket rate, which is 10%, 12%, 22% or 24% for most workers.
+            Social Security (6.2%) and Medicare (1.45%) come out too.
+          </p>
+          <p>
+            Only the overtime dollars above a bracket line are taxed at the higher rate. Your earlier pay
+            isn&apos;t re-taxed. If your check shows a bigger cut, that&apos;s withholding, not your final tax.
+            You settle the difference when you file.
+          </p>
           <h2>Overtime and tax brackets</h2>
           <p>
             Overtime can push some of your income into a higher bracket. Only the dollars above the
