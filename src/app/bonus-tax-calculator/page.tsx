@@ -43,6 +43,17 @@ export default function BonusTax() {
       ]}
       prose={
         <>
+          <h2>Bonus calculator after tax: how to read the result</h2>
+          <p>
+            To calculate a bonus after tax, take off {sw.rate * 100}% federal and 7.65% Social Security and
+            Medicare, then your state tax. That&apos;s about {flatPct}% gone before state tax, so a $2,000
+            bonus paid as its own check leaves about {usd(2000 * (1 - flatTotal))}.
+          </p>
+          <p>
+            Want a bonus paycheck calculator view? Choose &quot;Added to a paycheck&quot; and enter your regular
+            pay. It shows the combined check, like a bonus payroll calculator would. For your normal
+            check without a bonus, use the <a href="/paycheck-calculator/">paycheck calculator</a>.
+          </p>
           <h2>Two ways your bonus gets withheld</h2>
           <ul>
             <li><strong>Paid separately (flat method)</strong> — the bonus comes as its own payment and your employer withholds a flat {sw.rate * 100}% federal. Simple and predictable. This is what most people get.</li>

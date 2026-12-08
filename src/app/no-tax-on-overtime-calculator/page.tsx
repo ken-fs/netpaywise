@@ -43,6 +43,13 @@ export default function NoTaxOnOvertime() {
             income tax. It doesn&apos;t touch Social Security or Medicare, which are still 7.65% of all
             your pay.
           </p>
+          <h2>Overtime paycheck calculator or deduction calculator?</h2>
+          <p>
+            This page works out the yearly tax deduction on overtime, not a single paycheck. To see what one
+            check with overtime pays after tax, use the{" "}
+            <a href="/overtime-calculator/">overtime paycheck calculator</a>. Come back here to see what the
+            deduction saves you when you file.
+          </p>
           <h2>Get it in your paycheck, not just your refund</h2>
           <p>
             Payroll still withholds tax on overtime as normal. If you&apos;d rather see the money
