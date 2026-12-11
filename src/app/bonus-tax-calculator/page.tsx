@@ -43,6 +43,24 @@ export default function BonusTax() {
       ]}
       prose={
         <>
+          <h2>Payroll bonus calculator: what comes out of the check</h2>
+          <p>
+            This payroll bonus calculator shows the same four deductions your payroll team takes from a bonus:
+            federal income tax, Social Security, Medicare and state tax. Paid as its own check, the first three
+            come to about {flatPct}% before state tax. A $3,000 bonus leaves about {usd(3000 * (1 - flatTotal))}.
+          </p>
+          <p>
+            It doesn&apos;t have a box for 401(k) or health plan deductions. If you put part of the bonus into a
+            401(k), take that amount off first and enter the rest. The result is an estimate. Your payroll
+            system has the final number.
+          </p>
+          <h2>Bonus deduction calculator: what gets deducted</h2>
+          <ul>
+            <li>Federal income tax: {sw.rate * 100}% on a separate check.</li>
+            <li>Social Security: 6.2%, until your pay for the year passes {cap}.</li>
+            <li>Medicare: 1.45%.</li>
+            <li>State tax: depends on your state. Nine states have none.</li>
+          </ul>
           <h2>Bonus calculator after tax: how to read the result</h2>
           <p>
             To calculate a bonus after tax, take off {sw.rate * 100}% federal and 7.65% Social Security and
