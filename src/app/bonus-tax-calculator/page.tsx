@@ -5,7 +5,7 @@ import { ToolPage } from "@/components/ToolPage";
 import { usd } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "Bonus Tax Rate 2026 Calculator — Your Bonus After Tax",
+  title: "Bonus Tax Rate Calculator 2026 — Signing Bonus & Take-Home Pay",
   description:
     "Free 2026 bonus tax calculator. See your bonus after tax with the flat 22% method or added to a paycheck (aggregate method), plus Social Security and Medicare. No signup.",
   alternates: { canonical: "/bonus-tax-calculator/" },
@@ -26,8 +26,8 @@ export default function BonusTax() {
   return (
     <ToolPage
       appName="takehomepal Bonus Tax Calculator"
-      title="Bonus tax rate 2026 calculator: your bonus after tax."
-      lede={`The ${y} federal bonus tax rate is ${sw.rate * 100}% when paid separately. Add 7.65% for Social Security and Medicare, plus any state tax. See what actually lands, whether it comes as its own check or rides on a regular one.`}
+      title="Bonus tax rate calculator: your 2026 bonus after tax"
+      lede={`The flat federal withholding rate on a bonus is ${sw.rate * 100}% in ${y}. With 7.65% for Social Security and Medicare, you’d keep $703.50 per $1,000 before state tax. Compare that with adding the bonus to a paycheck. Neither estimate is your final tax bill.`}
       faq={[
         { q: "How much is a bonus taxed?", a: `Usually ${sw.rate * 100}% federal withholding plus 7.65% for Social Security and Medicare, so about 29.65% before any state tax. On a $5,000 bonus that's roughly $1,483 withheld and $3,518 kept in a state with no income tax.` },
         { q: `What is the bonus tax rate for ${y}?`, a: `The federal supplemental withholding rate is ${sw.rate * 100}% for ${y}, and ${sw.highRate * 100}% on supplemental wages over $1 million for the year. Social Security (6.2% up to ${cap} of total wages) and Medicare (1.45%) apply too.` },
@@ -50,9 +50,8 @@ export default function BonusTax() {
             come to about {flatPct}% before state tax. A $3,000 bonus leaves about {usd(3000 * (1 - flatTotal))}.
           </p>
           <p>
-            It doesn&apos;t have a box for 401(k) or health plan deductions. If you put part of the bonus into a
-            401(k), take that amount off first and enter the rest. The result is an estimate. Your payroll
-            system has the final number.
+            Enter the gross bonus. The calculator doesn’t model 401(k) or health plan deductions.
+            If those appear on your bonus check, ask payroll for an estimate that includes them.
           </p>
           <h2>Bonus deduction calculator: what gets deducted</h2>
           <ul>
@@ -144,14 +143,14 @@ export default function BonusTax() {
           </p>
           <h2>Signing bonus tax calculator</h2>
           <p>
-            A signing bonus paid as its own check loses about {flatPct}% before state tax. On a $10,000
+            With flat federal withholding and full Social Security and Medicare, set aside {flatPct}% before state tax. On a $10,000
             signing bonus, that&apos;s about {usd(10000 * flatTotal)} withheld and {usd(10000 * (1 - flatTotal))} kept.
             Enter your amount in the calculator above, pick your state, and you get the number for your check.
           </p>
           <p>
-            The same math works as a bonus pay calculator and for checking bonus check taxes.
-            If the bonus is added to a regular paycheck, switch to &quot;Added to a paycheck&quot; and
-            expect more withheld up front. Some of it can come back when you file.
+            For a $65,000 salary plus a $10,000 signing bonus, choose “Added to a paycheck” to try the aggregate method.
+            Enter $65,000 under Annual salary, not $75,000. The $10,000 goes in Bonus amount only.
+            Choose your pay frequency and filing status, then compare the two take-home amounts.
           </p>
           <h2>Signing bonus and commission tax</h2>
           <p>

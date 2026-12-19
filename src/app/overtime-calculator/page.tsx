@@ -4,7 +4,7 @@ import { OvertimeCalculator } from "@/components/OvertimeCalculator";
 import { ToolPage } from "@/components/ToolPage";
 
 export const metadata: Metadata = {
-  title: "Overtime Tax Calculator 2026 — Overtime Pay After Tax",
+  title: "How Much Is Overtime Taxed? 2026 Overtime Tax Calculator",
   description:
     "Free overtime calculator with taxes. Enter your rate and hours to see time and a half or double time, the federal tax, Social Security, Medicare and state tax taken out, and your take-home.",
   alternates: { canonical: "/overtime-calculator/" },
@@ -16,12 +16,12 @@ export default function Overtime() {
   return (
     <ToolPage
       appName="takehomepal Overtime Calculator"
-      title="Overtime tax calculator: what the extra hours really pay after tax."
-      lede="Overtime is taxed like the rest of your pay, so most people keep about 65–80% of it. Enter your rate, regular hours and overtime hours to see the week's gross at time and a half or double time, then what's left after taxes come out."
+      title="How much is overtime taxed? 2026 overtime tax calculator"
+      lede="Overtime has no special federal income tax rate. If payroll withholds 12% on your extra hours plus 7.65% for Social Security and Medicare, you keep $80.35 per $100 before state tax. Enter your hours and pay rate to estimate your extra take-home pay."
       faq={[
         { q: "How do I calculate time and a half?", a: "Multiply your hourly rate by 1.5. At $20 an hour, time and a half is $30. Then multiply by your overtime hours: 10 hours of overtime is $300 on top of your regular pay." },
         { q: "How much of my overtime do I keep after taxes?", a: "Usually 65–80%, depending on your bracket and state. At $22 an hour, 8 hours of time and a half is $264 gross. A single filer in a no-tax state working a 40-hour base week keeps about $212 of it after federal withholding, Social Security and Medicare. The calculator shows your number under the result." },
-        { q: "Is overtime taxed more?", a: "No. Overtime is regular income taxed at the same rates as the rest of your pay. A bigger check can be withheld at a higher rate, because payroll treats that week as if you earned it every week. That's why it feels like overtime gets hit harder. Any extra withholding comes back when you file." },
+        { q: "Is overtime taxed more?", a: "No. Overtime is regular income taxed at the same rates as the rest of your pay. A bigger check can be withheld at a higher rate, because payroll treats that week as if you earned it every week. That's why it feels like overtime gets hit harder. Extra withholding can reduce what you owe or increase your refund." },
         { q: "How much is overtime taxed?", a: "At the same rates as the rest of your pay. There's no special overtime rate. Federal tax, 6.2% Social Security, 1.45% Medicare and your state tax all apply, so you'll keep roughly 65–80% of each overtime dollar." },
         { q: "When does overtime start?", a: "Under federal law (the Fair Labor Standards Act), non-exempt workers get at least 1.5× their regular rate for hours over 40 in a workweek. A few states, like California, also pay overtime after 8 hours in a day." },
         { q: "When does double time apply?", a: "Federal law doesn't require it. California pays 2× after 12 hours in a day and after 8 hours on a seventh straight workday. Many union contracts and employers pay it for holidays. Switch the multiplier to check." },
@@ -56,15 +56,18 @@ export default function Overtime() {
           </p>
           <p>
             Your paycheck can look like a higher rate was used. That&apos;s because payroll withholds as if you earn
-            that big check every week. Any extra withholding comes back when you file your return.
+            that big check every week. Withholding counts toward your tax bill when you file.
           </p>
-          <h2>How much tax will I pay if I work overtime?</h2>
+          <h2>How much of a $300 overtime shift do you keep?</h2>
           <p>
-            You pay the same tax rates on overtime as on your other pay. The extra hours can push part of your income
-            into a higher bracket, and the 7.65% for Social Security and Medicare comes out too. Most people keep
-            about 65–80% of what they earn in overtime. Enter your rate and hours above to see your own number
-            for 2026.
+            At $20 an hour, 10 hours at time and a half adds $300 gross.
+            Assume Social Security and Medicare take $22.95 and there’s no state tax.
           </p>
+          <ul>
+            <li>At 12% federal withholding, subtract another $36. You keep $241.05.</li>
+            <li>At 22%, subtract $66 instead. You keep $211.05.</li>
+          </ul>
+          <p>To check your own rate, divide the extra withholding by the extra gross pay. In the first example, $58.95 ÷ $300 = 19.65%. Don’t divide by your whole paycheck.</p>
           <h2>How to calculate tax on overtime</h2>
           <p>
             Work out the gross first: rate × 1.5 × overtime hours. Then take off Social Security (6.2%),
