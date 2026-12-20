@@ -4,7 +4,7 @@ import { OvertimeCalculator } from "@/components/OvertimeCalculator";
 import { ToolPage } from "@/components/ToolPage";
 
 export const metadata: Metadata = {
-  title: "How Much Is Overtime Taxed? 2026 Overtime Tax Calculator",
+  title: "How Much Taxes Are Taken Out of Overtime Pay? 2026 Calculator",
   description:
     "Free overtime calculator with taxes. Enter your rate and hours to see time and a half or double time, the federal tax, Social Security, Medicare and state tax taken out, and your take-home.",
   alternates: { canonical: "/overtime-calculator/" },
@@ -16,8 +16,8 @@ export default function Overtime() {
   return (
     <ToolPage
       appName="takehomepal Overtime Calculator"
-      title="How much is overtime taxed? 2026 overtime tax calculator"
-      lede="Overtime has no special federal income tax rate. If payroll withholds 12% on your extra hours plus 7.65% for Social Security and Medicare, you keep $80.35 per $100 before state tax. Enter your hours and pay rate to estimate your extra take-home pay."
+      title="How much taxes are taken out of overtime pay?"
+      lede="At 12% federal withholding plus 7.65% for Social Security and Medicare, $19.65 comes out of every $100 in overtime before state tax. Your rate can differ. Enter your hours and pay rate to estimate your extra take-home pay."
       faq={[
         { q: "How do I calculate time and a half?", a: "Multiply your hourly rate by 1.5. At $20 an hour, time and a half is $30. Then multiply by your overtime hours: 10 hours of overtime is $300 on top of your regular pay." },
         { q: "How much of my overtime do I keep after taxes?", a: "Usually 65–80%, depending on your bracket and state. At $22 an hour, 8 hours of time and a half is $264 gross. A single filer in a no-tax state working a 40-hour base week keeps about $212 of it after federal withholding, Social Security and Medicare. The calculator shows your number under the result." },
@@ -29,6 +29,15 @@ export default function Overtime() {
       ]}
       prose={
         <>
+          <h2>Find the tax on just your extra hours</h2>
+          <p>
+            The tax lines cover your whole week. Look below Take-home for how much overtime reaches you.
+            Subtract that amount from Overtime pay to estimate the tax on those hours alone.
+          </p>
+          <p>
+            For example, if you keep $212 of $264, the difference is $52.
+            Divide $52 by $264 to get the share withheld: about 19.7%.
+          </p>
           <h2>The overtime formula</h2>
           <p>
             Weekly pay = (hourly rate × regular hours) + (hourly rate × 1.5 × overtime hours).

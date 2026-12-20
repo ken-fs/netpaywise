@@ -54,7 +54,7 @@ export default function TenNinetyNineTax() {
           <h2>1099 tax calculator for physicians</h2>
           <p>
             If you&apos;re a locum or contract doctor paid on a 1099, the same two taxes apply: self-employment tax and federal
-            income tax. Enter your 1099 pay minus expenses such as malpractice insurance, licenses, travel and CME, then add
+            income tax. Enter your gross 1099 pay. List eligible costs like malpractice insurance and licenses under Business expenses. Then enter
             any SEP-IRA or solo 401(k) contribution and health insurance premiums.
           </p>
           <p>
@@ -67,13 +67,16 @@ export default function TenNinetyNineTax() {
           <p>
             Self-employment tax is 15.3% of 92.35% of your profit, up to the {usd(prior.fica.socialSecurity.wageBase)} Social
             Security cap in {prior.taxYear}. Income tax comes on top at 10% to 37% depending on your bracket. Switch the year
-            to {prior.taxYear} in the calculator for your exact percentage.
+            to {prior.taxYear} in the calculator for an estimated percentage.
           </p>
-          <h2>The simple habit</h2>
+          <h2>How much to save from a client payment</h2>
           <p>
-            Every time a client pays you, move the calculator&apos;s percentage into a separate
-            savings account. When a quarterly due date comes around, the money is already
-            sitting there.
+            Apply the displayed percentage to your profit, not the full payment.
+            Say a client pays $1,000 and the job costs you $200. That leaves $800 in profit.
+          </p>
+          <p>
+            If your annual federal estimate is 25% of profit, set aside $200 for this job.
+            That&apos;s 20% of the original payment. Budget separately for any state tax.
           </p>
         </>
       }
