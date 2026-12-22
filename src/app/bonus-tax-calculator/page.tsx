@@ -5,7 +5,7 @@ import { ToolPage } from "@/components/ToolPage";
 import { usd } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "Bonus Tax Rate Calculator 2026 — Signing Bonus & Take-Home Pay",
+  title: "Yearly Bonus Tax Calculator 2026 — Annual & Signing Bonuses",
   description:
     "Free 2026 bonus tax calculator. See your bonus after tax with the flat 22% method or added to a paycheck (aggregate method), plus Social Security and Medicare. No signup.",
   alternates: { canonical: "/bonus-tax-calculator/" },
@@ -26,8 +26,8 @@ export default function BonusTax() {
   return (
     <ToolPage
       appName="takehomepal Bonus Tax Calculator"
-      title="Bonus tax rate calculator: your 2026 bonus after tax"
-      lede={`The flat federal withholding rate on a bonus is ${sw.rate * 100}% in ${y}. With 7.65% for Social Security and Medicare, you’d keep $703.50 per $1,000 before state tax. Compare that with adding the bonus to a paycheck. Neither estimate is your final tax bill.`}
+      title="Yearly bonus tax calculator: your 2026 bonus after tax"
+      lede={`On a $1,000 yearly bonus, you’d keep $703.50 before state tax under the flat method. That assumes ${sw.rate * 100}% federal withholding in ${y} and 7.65% for Social Security and Medicare. Compare that with adding the bonus to a paycheck. Neither estimate is your final tax bill.`}
       faq={[
         { q: "How much is a bonus taxed?", a: `Usually ${sw.rate * 100}% federal withholding plus 7.65% for Social Security and Medicare, so about 29.65% before any state tax. On a $5,000 bonus that's roughly $1,483 withheld and $3,518 kept in a state with no income tax.` },
         { q: `What is the bonus tax rate for ${y}?`, a: `The federal supplemental withholding rate is ${sw.rate * 100}% for ${y}, and ${sw.highRate * 100}% on supplemental wages over $1 million for the year. Social Security (6.2% up to ${cap} of total wages) and Medicare (1.45%) apply too.` },
@@ -43,6 +43,13 @@ export default function BonusTax() {
       ]}
       prose={
         <>
+          <h2>How to enter a yearly bonus quoted as a percentage</h2>
+          <p>
+            Multiply your eligible pay by the bonus percentage. If you earned $80,000 and your payout is 10%, enter $8,000 as the bonus. Don’t divide it by 12 if you get one year-end payment.
+          </p>
+          <p>
+            At 22% flat withholding, federal income tax takes $1,760. If the full bonus faces 7.65% in payroll taxes, subtract another $612. That leaves <strong>$5,628</strong> before state tax and other deductions.
+          </p>
           <h2>Payroll bonus calculator: what comes out of the check</h2>
           <p>
             This payroll bonus calculator shows the same four deductions your payroll team takes from a bonus:

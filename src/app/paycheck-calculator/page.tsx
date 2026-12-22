@@ -13,7 +13,7 @@ const OTHER_STATE: StateConfig = {
 };
 
 export const metadata: Metadata = {
-  title: "Paycheck Calculator 2026 — Take-Home Pay After Taxes",
+  title: "Paycheck Calculator & Paycheck Checker 2026 — Take-Home Pay",
   description:
     "Free US paycheck calculator for 2026. Enter your salary to see federal income tax, Social Security and Medicare taken out — and the take-home pay you actually keep.",
   alternates: { canonical: "/paycheck-calculator/" },
@@ -47,10 +47,9 @@ export default function PaycheckHub() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="wrap">
         <div style={{ paddingTop: 40 }}>
-          <h1>Paycheck calculator {federal.taxYear}: your take-home pay after taxes.</h1>
+          <h1>Paycheck calculator & paycheck checker {federal.taxYear}</h1>
           <p className="lede" style={{ color: "var(--slate)", maxWidth: "60ch" }}>
-            Pick your state, type your pay, and watch the split. No signup — just the math
-            behind your take-home.
+            Estimate your take-home pay and check it against your pay stub. Pick your state, enter your pay and match your pay schedule.
           </p>
         </div>
 
@@ -71,8 +70,13 @@ export default function PaycheckHub() {
           </p>
           <h2>Paycheck checker: is your pay stub right?</h2>
           <p>
-            Use the calculator above as a quick paycheck checker. Enter your gross pay, pay
-            frequency, filing status and state. Then compare each line to your stub.
+            Start with the current pay period, not the year-to-date column. Check gross pay first. If it’s off, compare your hours and rate before checking taxes.
+          </p>
+          <p>
+            For example, a $62,400 salary split across 26 equal checks pays $2,400 gross every two weeks. Twice a month means 24 checks of $2,600. Picking the wrong schedule creates a $200 gap before taxes.
+          </p>
+          <p>
+            Once gross pay matches, check your filing status and compare each deduction:
           </p>
           <ul>
             <li>Federal income tax, Social Security and Medicare should be close to the estimate.</li>
