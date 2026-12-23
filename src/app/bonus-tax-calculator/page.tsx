@@ -43,6 +43,20 @@ export default function BonusTax() {
       ]}
       prose={
         <>
+          <h2>How to estimate a Missouri or Kentucky bonus</h2>
+          <p>
+            For Missouri or Kentucky, choose <strong>Another state — enter its bonus rate</strong>.
+            The calculator doesn’t look up either state’s rate. Ask payroll for the percentage they’ll withhold for state income tax on your bonus.
+          </p>
+          <p>
+            If payroll gives you a dollar amount, divide it by the gross bonus and multiply by 100.
+            For example, $80 withheld on a $2,000 bonus means you’d enter <strong>4</strong>, not 0.04.
+            That’s an example, not an official rate for either state.
+          </p>
+          <p>
+            On a combined check, use only the state withholding attributable to the bonus.
+            If you only have the total, ask payroll what the same check would show without the bonus and subtract that amount.
+          </p>
           <h2>How to enter a yearly bonus quoted as a percentage</h2>
           <p>
             Multiply your eligible pay by the bonus percentage. If you earned $80,000 and your payout is 10%, enter $8,000 as the bonus. Don’t divide it by 12 if you get one year-end payment.
