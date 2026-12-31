@@ -30,8 +30,11 @@ export default function SalaryToHourly() {
           <h2>Salary to hourly rate: the quick rule</h2>
           <p>
             Divide an annual salary by 2,080 to get the hourly rate, or multiply an hourly
-            rate by 2,080 to get the salary. A rougher shortcut: halve the salary and drop
-            the thousands — $60,000 is about $30 an hour.
+            rate by 2,080 to get the salary. For weekly pay, divide the salary by 52.
+          </p>
+          <p>
+            For example, <a href="/salary-to-hourly/60000-a-year/">$60,000 a year works out to $28.85 an hour</a> at 40 hours a week.
+            That’s $1,153.85 a week before taxes. At 45 hours, the same weekly pay works out to $25.64 an hour.
           </p>
           <p>
             These are gross numbers, before tax. To see what an offer pays after federal tax

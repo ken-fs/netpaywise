@@ -5,7 +5,7 @@ import { ToolPage } from "@/components/ToolPage";
 import { usd } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "Yearly Bonus Tax Calculator 2026 — Annual & Signing Bonuses",
+  title: "2026 Bonus Tax Calculator — Take-Home Pay Estimator",
   description:
     "Free 2026 bonus tax calculator. See your bonus after tax with the flat 22% method or added to a paycheck (aggregate method), plus Social Security and Medicare. No signup.",
   alternates: { canonical: "/bonus-tax-calculator/" },
@@ -26,7 +26,7 @@ export default function BonusTax() {
   return (
     <ToolPage
       appName="takehomepal Bonus Tax Calculator"
-      title="Yearly bonus tax calculator: your 2026 bonus after tax"
+      title="2026 bonus tax estimator: how much will you keep?"
       lede={`On a $1,000 yearly bonus, you’d keep $703.50 before state tax under the flat method. That assumes ${sw.rate * 100}% federal withholding in ${y} and 7.65% for Social Security and Medicare. Compare that with adding the bonus to a paycheck. Neither estimate is your final tax bill.`}
       faq={[
         { q: "How much is a bonus taxed?", a: `Usually ${sw.rate * 100}% federal withholding plus 7.65% for Social Security and Medicare, so about 29.65% before any state tax. On a $5,000 bonus that's roughly $1,483 withheld and $3,518 kept in a state with no income tax.` },
@@ -101,7 +101,17 @@ export default function BonusTax() {
             Either way, Social Security (6.2%) and Medicare (1.45%) come out too. Social Security
             stops once your total pay for {y} passes {cap}, so a big year-end bonus can skip it.
           </p>
-          <h2>Bonus calculator: how to use it</h2>
+          <h2>How to check the bonus tax estimate against your pay stub</h2>
+          <p>
+            If your bonus came with regular pay, compare two pay stubs with the same base pay.
+            Subtract your usual federal income tax withholding from the amount on the bonus check.
+            Compare that difference with the calculator’s federal withholding estimate, not the total tax on the check.
+          </p>
+          <p>
+            For example, if withholding rose from $180 to $430, the extra withholding was $250.
+            Check for changes in regular hours or deductions before attributing all $250 to the bonus.
+          </p>
+          <h2>How to enter your bonus</h2>
           <ol>
             <li>Type the bonus amount and your regular pay.</li>
             <li>Pick how it&apos;s paid: its own check, or added to a regular paycheck.</li>
