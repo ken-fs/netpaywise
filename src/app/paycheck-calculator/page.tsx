@@ -13,7 +13,7 @@ const OTHER_STATE: StateConfig = {
 };
 
 export const metadata: Metadata = {
-  title: "Paycheck Calculator & Paycheck Checker 2026 — Take-Home Pay",
+  title: "Paycheck Calculator & Payroll Checker 2026 — Take-Home Pay",
   description:
     "Free US paycheck calculator for 2026. Enter your salary to see federal income tax, Social Security and Medicare taken out — and the take-home pay you actually keep.",
   alternates: { canonical: "/paycheck-calculator/" },
@@ -47,9 +47,9 @@ export default function PaycheckHub() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="wrap">
         <div style={{ paddingTop: 40 }}>
-          <h1>Paycheck calculator & paycheck checker {federal.taxYear}</h1>
+          <h1>Paycheck calculator & payroll checker {federal.taxYear}</h1>
           <p className="lede" style={{ color: "var(--slate)", maxWidth: "60ch" }}>
-            Estimate your take-home pay and check it against your pay stub. Pick your state, enter your pay and match your pay schedule.
+            Use this payroll checker to compare estimated take-home pay with your pay stub. Pick your state, enter your salary or hourly rate and match your pay schedule.
           </p>
         </div>
 
@@ -69,6 +69,8 @@ export default function PaycheckHub() {
             shrink the taxable slice. That's the lever most people forget.
           </p>
           <h2>Paycheck checker: is your pay stub right?</h2>
+          <p>For hourly pay, multiply regular hours by your rate. At $25 an hour, 38 hours means $950 before taxes. If your stub shows $900 for regular pay, check for two missing hours.</p>
+          <p>To compare schedules, see <a href="/25-an-hour-weekly-after-taxes/">weekly pay after taxes at $25 an hour</a> for 20, 30 and 40 hours.</p>
           <p>
             Start with the current pay period, not the year-to-date column. Check gross pay first. If it’s off, compare your hours and rate before checking taxes.
           </p>
